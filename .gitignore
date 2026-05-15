@@ -1,0 +1,23 @@
+# Python environment
+.venv/
+.venv-1/
+venv/
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# Mac system files
+.DS_Store
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw data
+data/raw/
+
+# Power BI temporary files
+*.tmp

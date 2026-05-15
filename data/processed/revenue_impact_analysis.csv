@@ -1,0 +1,20 @@
+﻿segment_type,segment_name,total_bookings,canceled_bookings,cancellation_rate,actual_revenue,potential_lost_revenue,revenue_at_risk_rate
+Distribution Channel,TA/TO,97870,40152,41.03,20809562.35,15286572.5,42.35
+Customer Type,Transient,89613,36514,40.75,19332636.95,14866466.96,43.47
+Hotel Type,City Hotel,79330,33102,41.73,14394410.18,10885059.78,43.06
+Market Segment,Online TA,56477,20739,36.72,13714401.42,10227646.11,42.72
+Hotel Type,Resort Hotel,40060,11122,27.76,11601850.23,5842177.34,33.49
+Market Segment,Groups,19811,12097,61.06,1869092.76,2800543.98,59.97
+Market Segment,Offline TA/TO,24219,8311,34.32,5659554.58,2492358.15,30.57
+Customer Type,Transient-Party,25124,6389,25.43,5055351.23,1489284.35,22.76
+Distribution Channel,Direct,14645,2557,17.46,4325241.68,1140859.12,20.87
+Market Segment,Direct,12606,1934,15.34,4099618.57,993409.82,19.51
+Customer Type,Contract,4076,1262,30.96,1484917.13,354160.62,19.26
+Distribution Channel,Corporate,6677,1474,22.08,827884.92,286208.54,25.69
+Market Segment,Corporate,5295,992,18.73,577912.19,196383.07,25.36
+Customer Type,Group,577,59,10.23,123355.1,17325.19,12.32
+Market Segment,Aviation,237,52,21.94,70868.36,16578.0,18.96
+Distribution Channel,GDS,193,37,19.17,33007.96,12989.46,28.24
+Distribution Channel,Undefined,5,4,80.0,563.5,607.5,51.88
+Market Segment,Complementary,743,97,13.06,4812.53,269.99,5.31
+Market Segment,Undefined,2,2,100.0,0.0,48.0,100.0

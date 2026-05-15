@@ -1,0 +1,5 @@
+﻿customer_type,total_bookings,canceled_bookings,cancellation_rate,average_daily_rate
+Transient,89613,36514,40.75,107.01
+Transient-Party,25124,6389,25.43,86.08
+Contract,4076,1262,30.96,87.55
+Group,577,59,10.23,83.49

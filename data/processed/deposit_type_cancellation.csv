@@ -1,0 +1,4 @@
+﻿deposit_type,total_bookings,canceled_bookings,cancellation_rate,average_daily_rate
+Non Refund,14587,14494,99.36,89.96
+No Deposit,104641,29694,28.38,103.53
+Refundable,162,36,22.22,76.21

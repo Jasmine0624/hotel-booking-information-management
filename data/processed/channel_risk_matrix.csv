@@ -1,0 +1,6 @@
+﻿distribution_channel,total_bookings,canceled_bookings,cancellation_rate,actual_revenue,potential_lost_revenue,volume_level,cancellation_risk_level,risk_category,recommended_action
+TA/TO,97870,40152,41.03,20809562.35,15286572.5,High Volume,High Cancellation,Priority Risk Channel,Monitor closely and reduce cancellation risk
+Direct,14645,2557,17.46,4325241.68,1140859.12,Low Volume,Low Cancellation,Low Priority Channel,Monitor with lower priority
+Corporate,6677,1474,22.08,827884.92,286208.54,Low Volume,Low Cancellation,Low Priority Channel,Monitor with lower priority
+GDS,193,37,19.17,33007.96,12989.46,Low Volume,Low Cancellation,Low Priority Channel,Monitor with lower priority
+Undefined,5,4,80.0,563.5,607.5,Low Volume,High Cancellation,Small but Risky Channel,Review data quality and business logic

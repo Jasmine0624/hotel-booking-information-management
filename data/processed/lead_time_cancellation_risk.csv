@@ -1,0 +1,7 @@
+﻿lead_time_band,lead_time_order,total_bookings,canceled_bookings,cancellation_rate
+0-7 days,1,19746,1902,9.63
+8-30 days,2,18960,5283,27.86
+31-90 days,3,29553,11141,37.7
+91-180 days,4,26439,11821,44.71
+181-365 days,5,21544,11947,55.45
+365+ days,6,3148,2130,67.66

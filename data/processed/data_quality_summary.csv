@@ -1,0 +1,10 @@
+﻿issue_type,issue_count
+Missing company,112593
+Missing agent,16340
+Invalid total nights,715
+Missing country,488
+Invalid guest count,180
+Missing children,4
+Negative ADR,1
+High ADR greater than 1000,1
+Reservation status inconsistency,0
